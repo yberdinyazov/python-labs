@@ -1,0 +1,8 @@
+/env
+lab_1/lab1 (1).pdf
+/lab
+training_multiprocessing/
+lab_2/*
+lab_0/*
+!lab_2/main.py
+data_PY/measurements.txt
