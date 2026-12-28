@@ -5,5 +5,7 @@ training_multiprocessing/
 lab_2/*
 lab_0/*
 !lab_2/main.py
+!lab_2/README.MD
+!lab_2/stats.py
 data_PY/measurements.txt
 data_PY/*.txt
