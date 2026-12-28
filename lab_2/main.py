@@ -9,7 +9,7 @@ def main():
         for line in f:
             data = line.split(b";")
             city = data[0]
-            temperature = float(data[1])
+            temperature = int(data[1].replace(b".",b""))
             if city not in city_stats:
                 city_stats[city]=StationStats(temperature)
             else:
